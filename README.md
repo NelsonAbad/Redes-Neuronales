@@ -12,4 +12,4 @@ El trabajo incluye entrenamiento, evaluación, preprocesamiento de nuevas imáge
 
 [Reporte CV en HTML](realtime_mnist.html)
 
-[Video 撮影中]()
+[Video](https://drive.google.com/file/d/1Q1pOzHjrkdp4KXi3RKYDPOZmgRyE6kot/view?usp=sharing)
